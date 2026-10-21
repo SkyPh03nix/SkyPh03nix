@@ -10,7 +10,7 @@
   <!-- Left column: About Me -->
   <td align="left" width="50%">
     <h3>Hi, I'm Monja 👋</h3>
-    <p>I'm currently studying AI and Data Science in Regensburg.</p>
+    <p>I'm currently studying Computer Science in Regensburg.</p>
     <p>📫 Contact: [monja.biendl@gmail.com]</p>
   </td>
 
